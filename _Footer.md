@@ -1,0 +1,1 @@
+Game Vault · Copyright (c) 2026 Skitzelles · Free, noncommercial ([PolyForm Noncommercial 1.0.0](https://github.com/skitzellez/xbox-game-vault/blob/main/LICENSE)) · [Discord](https://discord.gg/RmhhWgguvw) · [Patreon](https://www.patreon.com/Skitzelles)
