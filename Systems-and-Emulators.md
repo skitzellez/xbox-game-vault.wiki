@@ -1,0 +1,71 @@
+Game Vault plays more than 90 systems. You never pick an emulator yourself: Game Vault starts the one that suits the game and sets it up. Most of them are our own builds, made to work with Game Vault on the Xbox.
+
+## Big consoles
+
+| System | Plays in |
+|---|---|
+| Original Xbox | xemu for Xbox Dev Mode (ours) |
+| Xbox 360 | Xenia for Game Vault (ours, based on Xenia Canary). Series X\|S only. |
+| PlayStation | RetroArch for Game Vault |
+| PlayStation 2 | XBSX2 for Game Vault (ours, based on XBSX2) |
+| PlayStation 3 | RPCS3 for Game Vault (ours, based on RPCS3) |
+| PSP | PPSSPP |
+| PS Vita | Game Vault · PS Vita (ours, based on Vitox and Vita3K) |
+| GameCube and Wii | Dolphin for Game Vault (ours) |
+| Wii U | Game Vault · Wii U (ours, based on Cemu) |
+| Dreamcast | Flycast for Game Vault (ours), or the original Flycast app |
+| Sega Saturn | Game Vault · Ymir (ours, Series X\|S) once it's installed and your Saturn BIOS is on the drive. Otherwise RetroArch for Game Vault. |
+
+## Arcade
+
+| Boards | Plays in |
+|---|---|
+| Arcade sets (FinalBurn Neo and MAME, known by their `.zip` name) and Sega Model 3 | RetroArch for Game Vault |
+| Sega NAOMI, NAOMI 2 and Atomiswave | Flycast for Game Vault |
+| Triforce | Dolphin for Game Vault |
+
+All arcade games share the ARCADE tab. You can browse it by maker and by board.
+
+## Classic consoles and handhelds
+
+All of these play in **RetroArch for Game Vault**.
+
+| Group | Systems |
+|---|---|
+| Nintendo | NES, Famicom Disk System, SNES, Satellaview, N64, Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS, Virtual Boy, Pokémon Mini, Game & Watch |
+| Sega | Master System, SG-1000, Genesis / Mega Drive, 32X, Sega CD, Game Gear, Pico |
+| NEC | PC Engine / TurboGrafx-16, SuperGrafx, PC Engine CD, PC-FX |
+| Atari | 2600, 5200, 7800, Lynx, Jaguar |
+| CD consoles | 3DO, Neo Geo CD, CD-i, Amiga CD32 |
+| More consoles | Neo Geo Pocket, WonderSwan, ColecoVision, Intellivision, Vectrex, Channel F, Supervision, Odyssey 2, Arcadia 2001, Mega Duck |
+
+## Computers, PC games and homebrew
+
+These play in **RetroArch for Game Vault** too.
+
+| Group | Systems |
+|---|---|
+| Home computers | MSX, MSX2, MSX2+, MSX turbo R, Commodore 64, VIC-20, Plus/4, Amiga, ZX Spectrum, ZX81, Atari ST, Atari 800, Apple II, Macintosh, Amstrad CPC, BBC Micro, Thomson, PC-88, PC-98, Sharp X1, X68000 |
+| PC games | DOS, ScummVM adventures, Doom, Quake, Wolfenstein 3D, Cave Story, RPG Maker 2000/2003, text adventures |
+| Homebrew | PICO-8, CHIP-8, Arduboy, TIC-80, WASM-4, LowRes NX, Vircon32, Uzebox |
+
+## Other apps
+
+| What | Plays in |
+|---|---|
+| Flash games | Game Vault · Flash (ours, based on Ruffle) |
+| OpenBOR beat 'em ups | Game Vault · OpenBOR (ours) |
+| Pinball tables (`.vpx`) | Game Vault · Visual Pinball (ours, based on Visual Pinball X) |
+| Native ports | Their own Xbox apps. Game Vault lists them on the NATIVE PORTS shelf and starts them. |
+| Games streamed from your PC | Moonlight for Xbox (with Sunshine on the PC) |
+| Websites and free TV channels | Game Vault · Web |
+
+## Want a different emulator for a system?
+
+**Options > Systems > Emulator per system** lets you play a system's games in another emulator. Automatic is the one Game Vault picks. Another one can fix a game, or break it. If a game stops working, set it back to Automatic.
+
+## Our builds and the original teams
+
+Our emulator builds are made for Game Vault. Please don't take problems with them to the original emulator teams. They don't make or support these builds. Ask on the [Game Vault Discord](https://discord.gg/RmhhWgguvw) instead.
+
+Every build has its own page on GitHub. See the Game Vault family list on the [main page](https://github.com/skitzellez/xbox-game-vault#-the-game-vault-family).

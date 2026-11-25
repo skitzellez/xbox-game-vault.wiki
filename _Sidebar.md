@@ -1,23 +1,27 @@
-**[[Home]]**
+**[Home](Home)**
 
 **Getting started**
-- [[Installation]]
-- [[Adding Games]]
-- [[Network Games]]
-- [[Updating]]
+- [Installing](Installing)
+- [Adding Games](Adding-Games)
+- [Controls](Controls)
+- [Updating](Updating)
 
 **Playing**
-- [[Systems]]
-- [[BIOS Files]]
-- [[Controls]]
-- [[Saves and Save States]]
-- [[Online Play]]
+- [Systems and Emulators](Systems-and-Emulators)
+- [BIOS Files](BIOS-Files)
+- [Network Games](Network-Games)
+- [Game Page](Game-Page)
+- [Playing Online](Playing-Online)
+
+**Your stuff**
+- [Options](Options)
+- [Saves and Storage](Saves-and-Storage)
+- [Library Features](Library-Features)
 
 **Help**
-- [[Troubleshooting]]
-- [[FAQ]]
-- [[Reporting a Problem]]
+- [Troubleshooting](Troubleshooting)
+- [Privacy](Privacy)
 
 ---
-⬇️ [Download](https://github.com/skitzellez/xbox-game-vault/releases/latest)
-💬 [Discord](https://discord.gg/RmhhWgguvw)
+
+[Download](https://github.com/skitzellez/xbox-game-vault/releases/latest) · [Discord](https://discord.gg/RmhhWgguvw)

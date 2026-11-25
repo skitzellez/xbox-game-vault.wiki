@@ -1,36 +1,47 @@
-<p align="center"><img src="https://raw.githubusercontent.com/skitzellez/xbox-game-vault/main/GameVault/art/logo-banner.png" alt="Game Vault" width="600"></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/skitzellez/xbox-game-vault/main/GameVault/art/logo-banner.png" alt="Game Vault" width="640">
+</p>
 
-# Welcome to the Game Vault wiki
+<p align="center"><b>Every game. One vault.</b></p>
 
-**Game Vault** turns an Xbox Series X|S in Developer Mode into one big game library. Plug in a USB drive with your games, pick one, press **A**. Game Vault names it, finds the box art and starts it in the right emulator, already set up.
+Welcome to the Game Vault wiki. Game Vault turns an Xbox Series X|S in Developer Mode into one big game library for the TV. You plug in a USB drive, pick a game and press A. Game Vault finds the right emulator, sets it up and starts the game.
 
-> **No games, Microsoft BIOS files or keys are included, and none ever will be.** Use dumps of games and consoles you own.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/skitzellez/xbox-game-vault/main/GameVault/art/screens/library.jpg" alt="The Game Vault library on a TV" width="860">
+</p>
 
-## Start here
+## New here? Start with these
 
-| I want to... | Go to |
+| | Page | What you'll find |
+|---|---|---|
+| 1 | [Installing](Installing) | Dev Mode, the setup program for Windows or Mac, and the first start |
+| 2 | [Adding Games](Adding-Games) | USB drives, folders, file types, zips and game discs |
+| 3 | [Controls](Controls) | Every button in Game Vault and in each emulator |
+| 4 | [Updating](Updating) | How Game Vault and its emulators stay up to date |
+
+## Everything else
+
+| Page | What you'll find |
 |---|---|
-| Install Game Vault for the first time | [[Installation]] |
-| Put my games on a USB drive | [[Adding Games]] |
-| Play games from my PC or NAS | [[Network Games]] |
-| See which systems work | [[Systems]] |
-| Add BIOS files | [[BIOS Files]] |
-| Learn the buttons | [[Controls]] |
-| Know where my saves are | [[Saves and Save States]] |
-| Play with friends online | [[Online Play]] |
-| Update everything | [[Updating]] |
-| Fix a problem | [[Troubleshooting]] and [[FAQ]] |
-| Send a problem report | [[Reporting a Problem]] |
+| [Systems and Emulators](Systems-and-Emulators) | Which emulator plays each system |
+| [BIOS Files](BIOS-Files) | Which systems need one, where it goes and the free ones that come built in |
+| [Network Games](Network-Games) | Playing from your PC, a NAS or your own cloud, and sending games from a PC or phone |
+| [Game Page](Game-Page) | What you can do from a game's page, including the Xbox and Xbox 360 settings |
+| [Options](Options) | Every setting, section by section |
+| [Playing Online](Playing-Online) | XB Online, Insignia, online rooms and link play |
+| [Saves and Storage](Saves-and-Storage) | Where your saves live, backups, save sync and console space |
+| [Library Features](Library-Features) | Tabs, themes, Collections, Franchises, Movies & Music, Kid mode and more |
+| [Troubleshooting](Troubleshooting) | Common problems, fixes and how to send a report |
+| [Privacy](Privacy) | What Game Vault connects to and why |
 
-## Quick facts
+## Good to know
 
-- **94 systems**: original Xbox, Xbox 360, PlayStation 1, 2 and 3, PS Vita, GameCube, Wii, Wii U, Dreamcast, arcade, classic consoles, home computers and homebrew.
-- **Any USB drive**, any folders, any file names. FAT32, exFAT and NTFS all work.
-- **One setup program** on a Windows PC (Mac in beta) installs everything.
-- **Free.** No account, no ads.
+- Game Vault is free and always will be. No ads, no accounts, nothing locked.
+- No games, Microsoft BIOS files or keys are included, and none ever will be. Use dumps of games and consoles you own.
+- It's still young, and things change fast. If something doesn't work, a report helps a lot. See [Troubleshooting](Troubleshooting).
 
-## Get help
+## Links
 
-- 💬 [Game Vault Discord](https://discord.gg/RmhhWgguvw): help, news and bug reports
-- 🐞 [Open an issue](https://github.com/skitzellez/xbox-game-vault/issues/new)
-- ⬇️ [Download the latest release](https://github.com/skitzellez/xbox-game-vault/releases/latest)
+- **Download:** [latest release](https://github.com/skitzellez/xbox-game-vault/releases/latest)
+- **Help and news:** [Game Vault Discord](https://discord.gg/RmhhWgguvw)
+- **Bug reports:** [Issues](https://github.com/skitzellez/xbox-game-vault/issues)
