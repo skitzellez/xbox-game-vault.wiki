@@ -14,6 +14,7 @@ Game Vault plays more than 90 systems. You never pick an emulator yourself: Game
 | GameCube and Wii | Dolphin for Game Vault (ours) |
 | Wii U | Game Vault · Wii U (ours, based on Cemu) |
 | Dreamcast | Flycast for Game Vault (ours), or the original Flycast app |
+| Nintendo 3DS | Game Vault · Azahar (ours, Series X\|S) once it's installed. Otherwise RetroArch for Game Vault. |
 | Sega Saturn | Game Vault · Ymir (ours, Series X\|S) once it's installed and your Saturn BIOS is on the drive. Otherwise RetroArch for Game Vault. |
 
 ## Arcade
@@ -32,7 +33,7 @@ All of these play in **RetroArch for Game Vault**.
 
 | Group | Systems |
 |---|---|
-| Nintendo | NES, Famicom Disk System, SNES, Satellaview, N64, Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS, Virtual Boy, Pokémon Mini, Game & Watch |
+| Nintendo | NES, Famicom Disk System, SNES, Satellaview, N64, Game Boy, Game Boy Color, Game Boy Advance, DS, 3DS (without Game Vault · Azahar), Virtual Boy, Pokémon Mini, Game & Watch |
 | Sega | Master System, SG-1000, Genesis / Mega Drive, 32X, Sega CD, Game Gear, Pico |
 | NEC | PC Engine / TurboGrafx-16, SuperGrafx, PC Engine CD, PC-FX |
 | Atari | 2600, 5200, 7800, Lynx, Jaguar |

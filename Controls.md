@@ -59,6 +59,10 @@ In **Options > Systems > Xemu setup** you can choose which buttons open xemu's m
 
 Open RetroArch's Quick Menu. **Return to Game Vault** is the first option, with the Game Vault icon. It closes the game and takes you straight back.
 
+**Nintendo 3DS (Azahar)**
+
+Press **Start + Select** for the pause screen: Resume, Quick Save, Quick Load, Swap Screens, Screen Layout, Settings and Quit to Game Vault.
+
 **Sega Saturn (Ymir)**
 
 Hold **View + Menu** to come back to Game Vault.
