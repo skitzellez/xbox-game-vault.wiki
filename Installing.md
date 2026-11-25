@@ -26,7 +26,7 @@ Game Vault doesn't run in normal (Retail) mode. You can switch the Xbox back to 
 **Windows**
 
 1. Download **GameVault-Setup.zip** from the [latest release](https://github.com/skitzellez/xbox-game-vault/releases/latest) and unzip it.
-2. Double-click **Install Game Vault.bat**. If Windows warns you, click **More info**, then **Run anyway**.
+2. Double-click **Install Game Vault (Windows)**. If Windows warns you, click **More info**, then **Run anyway**.
 
 **Mac (beta, tested on macOS Sonoma 14.7)**
 

@@ -3,7 +3,7 @@ You don't need a USB drive for every game. Game Vault can play games from a shar
 ## The easiest way: from your Windows PC
 
 1. Open Game Vault on the TV.
-2. On the PC, run **Share games with Xbox.bat** from the setup zip and pick your games folder.
+2. On the PC, run **Share Games With Xbox** from the setup zip and pick your games folder.
 3. The TV asks if you want to add games from that PC. Press **A**.
 
 That's it. Nothing to type. The PC gets its own account that can only read that folder, so your own Windows account and password are never used.
