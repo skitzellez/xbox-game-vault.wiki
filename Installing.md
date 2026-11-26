@@ -46,7 +46,6 @@ It walks you through these steps and tells you what it's doing at each one.
 | 5. Controllers | Sets up controllers for the emulators. |
 | 6. Games drives on this PC | If your games drive is plugged into the PC, it gets it ready for the Xbox. Nothing on it is erased. |
 | 7. What to do on the console | A short list of what's left on the Xbox side. |
-| 8. Keep this Xbox up to date | Optional. Your PC can install new releases by itself, checked every hour while the PC is on. |
 
 The setup also turns on the Dev Home setting that makes new apps start as **Game** instead of **App**. That gives the emulators the full memory they need.
 

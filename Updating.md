@@ -32,9 +32,7 @@ A few tips:
 
 ## With the PC setup
 
-Running **GameVault-Setup.zip** from the [latest release](https://github.com/skitzellez/xbox-game-vault/releases/latest) again updates anything that's out of date. If you turned on step 8 during setup, your PC does this every hour by itself while the Xbox is on and no game is running.
-
-To turn the PC auto-update off again, run `"Install Game Vault (Windows).bat" -RemoveAutoUpdate` from a Command Prompt in the setup folder.
+Running **GameVault-Setup.zip** from the [latest release](https://github.com/skitzellez/xbox-game-vault/releases/latest) again updates anything that's out of date. You don't need to leave your PC on for updates anymore, since Game Vault keeps itself and its emulators up to date. If you turned on the old hourly PC updates in an earlier setup, running the new setup once turns them off.
 
 ## Do I have to update?
 
