@@ -42,6 +42,7 @@ Press **Menu** to open Options. The sections are down the left, the settings are
 | **Save sync** | Keeps your saves the same as a folder on your PC or NAS. See [Saves and Storage](Saves-and-Storage). |
 | **Continue on your phone** | Stop a game here and pick it up on your phone with Game Vault for Android, and back |
 | **Kid mode** | A PIN, play time each day, and games hidden by age rating or by hand. See [Library Features](Library-Features). |
+| **Hidden Games** | The games you hid from their page. Show one again, or press Y to show them all. |
 | **Achievements** | Sign in to RetroAchievements with your phone and earn achievements in classic games |
 | **Your stats** | How long you played each game and each system, all time or this year |
 
