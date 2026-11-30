@@ -20,6 +20,7 @@ The pictures are saved on your USB drive next to your box art, so they don't dow
 | Setting | What it does |
 |---|---|
 | **Box Art** | Change the cover. Scan the code with your phone to take a photo of your own box, pick any picture, use a link, or use the game's title screen. You can always put the original back. |
+| **Emulator** | FBNeo and MAME arcade games only: which emulator plays this game (Automatic, FinalBurn Neo, MAME 2003-Plus, MAME 2010 or MAME (Current)). Each MAME version needs game files made for it. Online rooms always use Automatic. |
 | **Controls** | Shows which button does what in this game, after you've played it once |
 | **Hide Game** | Takes the game off your shelves. The file stays on your drive. Bring it back in Options > Saves & Play > Hidden Games. Not shown while Kid mode is on. |
 | **This copy** | The file, its format, size and where it is, and what the game still needs (like a BIOS) |
