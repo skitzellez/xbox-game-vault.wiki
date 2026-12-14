@@ -10,6 +10,7 @@ Move through the list with the **D-pad** and press **A**. **LB** and **RB** jump
 | **Game Settings** | Everything else for this game (see below) |
 | **Play Online** | Opens an online room for this game, or joins one that's open. Shows for games that can play online. |
 | **Save States** | Start right from one of your save states, with a picture of each |
+| **Manual** | Opens the game's manual, when one is found for it |
 | **Favorite** | Adds the game to FAVORITES, or takes it off |
 | **Delete** | Deletes the game from the drive. It asks first, and your saves are kept. |
 
@@ -19,6 +20,7 @@ The pictures are saved on your USB drive next to your box art, so they don't dow
 
 | Setting | What it does |
 |---|---|
+| **Recommended Settings** | Shows for games we have tested settings for. Press **A** to use them, and **A** again to go back to Automatic. The hint lists what it changes. |
 | **Box Art** | Change the cover. Scan the code with your phone to take a photo of your own box, pick any picture, use a link, or use the game's title screen. You can always put the original back. |
 | **Emulator** | FBNeo and MAME arcade games only: which emulator plays this game (Automatic, FinalBurn Neo, MAME 2003-Plus, MAME 2010 or MAME (Current)). Each MAME version needs game files made for it. Online rooms always use Automatic. |
 | **Controls** | Shows which button does what in this game, after you've played it once |

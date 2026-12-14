@@ -17,6 +17,9 @@
 | **SURPRISE ME** | Spins and picks a game for you. Press **X** after the spin to open its page. |
 | **ONLINE** | Online players, rooms and game nights. See [Playing Online](Playing-Online). |
 | **MOVIES & MUSIC** | Your own videos, music and pictures |
+| **DAILY CHALLENGE** | Today's game and its leaderboard |
+| **JAVA** | Old School RuneScape and your Java phone games |
+| **TEKNOPARROT** | Windows-based arcade games |
 
 A tab only shows when you have games for it. You can hide ONLINE and MOVIES & MUSIC in **Options > Library > Main screen tabs**.
 
@@ -34,6 +37,10 @@ Pick one in **Options > Look & sound > Themes**.
 | **Timeline** | Every game on the year it came out, oldest first. LB and RB jump a decade. |
 
 Every console gets its own colours and moving background. Covers can be flat or 3D boxes.
+
+## Daily Challenge
+
+One classic game a day for everyone. Sign in to RetroAchievements, play today's challenge in hardcore mode, and your score goes on a leaderboard. Beat the score, climb the top 10 and keep your streak going.
 
 ## Search
 

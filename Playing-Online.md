@@ -46,6 +46,22 @@ Many RetroArch systems can play online in rooms.
 
 Rooms only show when both players have the same game and emulator version.
 
+## PlayStation 2: online servers
+
+Some PlayStation 2 games can go online again through fan-run servers. On the game's page, open **Game Settings** and turn on **Play Online**. Game Vault sets up the network for that game, and the game's own network setup can stay on automatic.
+
+## GameCube and Wii: online rooms
+
+On a GameCube or Wii game's page, **Play Online** opens Dolphin's own online room for that game, so you can play with a friend who has the same game.
+
+## Dreamcast: DCNet
+
+Dreamcast games that went online can use DCNet, which is built into Flycast. There is nothing to turn on: choose the game's online mode and it dials in. If the first try says it can't connect, try once more.
+
+## Wii channels: WiiLink
+
+WiiLink brings Wii channels like the Forecast Channel back to life. Patch your own channels with WiiLink's patcher and put them with your Wii games. Game Vault turns WiiLink on for those channels by itself (you can turn it off in the channel's **Game Settings**).
+
 ## Game Boy: link play
 
 Game Boy games can link like the old link cable, so you can trade and battle, each with your own game and save. Open a room from the game's page and your friend joins from their ONLINE tab.

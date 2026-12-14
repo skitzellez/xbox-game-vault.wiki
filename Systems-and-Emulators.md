@@ -1,4 +1,4 @@
-Game Vault plays more than 90 systems. You never pick an emulator yourself: Game Vault starts the one that suits the game and sets it up. Most of them are our own builds, made to work with Game Vault on the Xbox.
+Game Vault plays over 100 systems. You never pick an emulator yourself: Game Vault starts the one that suits the game and sets it up. Most of them are our own builds, made to work with Game Vault on the Xbox.
 
 ## Big consoles
 
@@ -9,21 +9,23 @@ Game Vault plays more than 90 systems. You never pick an emulator yourself: Game
 | PlayStation | RetroArch for Game Vault |
 | PlayStation 2 | XBSX2 for Game Vault (ours, based on XBSX2) |
 | PlayStation 3 | RPCS3 for Game Vault (ours, based on RPCS3) |
-| PSP | PPSSPP |
+| PSP | PPSSPP for Game Vault (ours, based on PPSSPP) |
 | PS Vita | Game Vault · PS Vita (ours, based on Vitox and Vita3K) |
 | GameCube and Wii | Dolphin for Game Vault (ours) |
 | Wii U | Game Vault · Wii U (ours, based on Cemu) |
 | Dreamcast | Flycast for Game Vault (ours), or the original Flycast app |
 | Nintendo 3DS | Game Vault · Azahar (ours, Series X\|S) once it's installed. Otherwise RetroArch for Game Vault. |
+| Nintendo Switch | [Jadyx](https://github.com/JulianDr14/jadyx) by JulianDr14. Not ours: install it yourself from its page (0.4.4.4 or newer). Game Vault finds your Switch games and starts them in it. |
 | Sega Saturn | Game Vault · Ymir (ours, Series X\|S) once it's installed and your Saturn BIOS is on the drive. Otherwise RetroArch for Game Vault. |
 
 ## Arcade
 
 | Boards | Plays in |
 |---|---|
-| Arcade sets (FinalBurn Neo and MAME, known by their `.zip` name) and Sega Model 3 | RetroArch for Game Vault |
+| Arcade sets (FinalBurn Neo and MAME, known by their `.zip` name), Sega Model 3 and Hyper Neo Geo 64 | RetroArch for Game Vault |
 | Sega NAOMI, NAOMI 2 and Atomiswave | Flycast for Game Vault |
 | Triforce | Dolphin for Game Vault |
+| TeknoParrot: Windows-based arcade games (early) | Game Vault · Arcade (ours). They have their own TEKNOPARROT tab. |
 
 All arcade games share the ARCADE tab. You can browse it by maker and by board.
 
@@ -56,6 +58,8 @@ These play in **RetroArch for Game Vault** too.
 |---|---|
 | Flash games | Game Vault · Flash (ours, based on Ruffle) |
 | OpenBOR beat 'em ups | Game Vault · OpenBOR (ours) |
+| MUGEN fighting games | Game Vault · Ikemen GO (ours, based on Ikemen GO) |
+| Java phone games (`.jar`) and Old School RuneScape | Game Vault · Java (ours). Both are on the JAVA tab. Press **RT** to install it. |
 | Pinball tables (`.vpx`) | Game Vault · Visual Pinball (ours, based on Visual Pinball X) |
 | Native ports | Their own Xbox apps. Game Vault lists them on the NATIVE PORTS shelf and starts them. |
 | Games streamed from your PC | Moonlight for Xbox (with Sunshine on the PC) |
