@@ -1,4 +1,4 @@
-Game Vault plays over 100 systems. You never pick an emulator yourself: Game Vault starts the one that suits the game and sets it up. Most of them are our own builds, made to work with Game Vault on the Xbox.
+Game Vault plays over 200 systems. You never pick an emulator yourself: Game Vault starts the one that suits the game and sets it up. Most of them are our own builds, made to work with Game Vault on the Xbox.
 
 ## Big consoles
 
@@ -51,6 +51,19 @@ These play in **RetroArch for Game Vault** too.
 | Home computers | MSX, MSX2, MSX2+, MSX turbo R, Commodore 64, VIC-20, Plus/4, Amiga, ZX Spectrum, ZX81, Atari ST, Atari 800, Apple II, Macintosh, Amstrad CPC, BBC Micro, Thomson, PC-88, PC-98, Sharp X1, X68000 |
 | PC games | DOS, ScummVM adventures, Doom, Quake, Wolfenstein 3D, Cave Story, RPG Maker 2000/2003, text adventures |
 | Homebrew | PICO-8, CHIP-8, Arduboy, TIC-80, WASM-4, LowRes NX, Vircon32, Uzebox |
+
+## Newest systems
+
+These play in **RetroArch for Game Vault**. Game Vault downloads each one's emulator by itself the first time you play. Systems marked \* are new and not tested by us yet: Game Vault shows **Untested** next to them. Most of them need BIOS files dumped from your own machine; each system's page on [gamevault.fyi](https://gamevault.fyi/#systems) names the files.
+
+| Group | Systems |
+|---|---|
+| PlayStation | PocketStation \* |
+| Nintendo | Super Game Boy, SuFami Turbo \*, Nintendo 64DD |
+| Consoles and handhelds | NUON, CreatiVision \*, My Vision, Pioneer LaserActive \*, Commodore CDTV \*, Amstrad GX4000, Palm OS \*, TI-83 Calculator \*, Dingoo A320, Tamagotchi, BBK Longman 4980 \*, Bally Astrocade \*, RCA Studio II \*, Interton VC 4000, VideoBrain \*, Super A'Can \*, Casio PV-1000, Casio Loopy \*, V.Smile \*, VTech Socrates \*, APF MP1000 \*, Gamate \*, Hartung Game Master \*, Game.com \*, Epoch Game Pocket Computer \*, Microvision, Adventure Vision \*, Entex Select-A-Game, GameKing \*, Super Cassette Vision \*, Sega Beena \*, Toshiba Visicom \*, Bandai Playdia, Mattel HyperScan, VTech V.Flash \*, Aquaplus P/ECE \* |
+| Home computers | Commodore 128, Commodore PET, Commodore CBM-II, Enterprise 64/128 \*, Philips P2000T, Galaksija, Elektronika BK \*, PC XT, Coleco Adam \*, Tomy Tutor \*, Bandai RX-78 \*, Apple IIGS \*, Apple III \*, Acorn Archimedes \*, Acorn Electron \*, Acorn Atom \*, TI-99/4A \*, TRS-80 \*, TRS-80 Color Computer \*, Dragon 32/64 \*, Oric Atmos \*, SAM Coupe \*, Spectravideo \*, Jupiter Ace \*, Fujitsu FM-7 \*, Sharp MZ \*, NEC PC-6001 \*, NEC PC-8001 \*, Sord M5 \*, Mattel Aquarius \*, Exidy Sorcerer \*, Memotech MTX \*, Tatung Einstein \*, VTech Laser 310/VZ \*, MicroBee \*, Sinclair QL \*, Camputers Lynx \*, Sony SMC-777 \*, Toshiba Pasopia \*, Sanyo PHC-25 \*, Casio PV-2000 \*, Videoton TVC \*, Philips VG 5000 \*, Exelvision EXL 100 \*, Vector-06C \*, Orion-128 \*, Nascom 2 \*, Grundy NewBrain \*, Microtan 65 \*, EACA Colour Genie \*, KC 85/4 \*, Tesla PMD 85 \*, DAI Personal Computer \*, Compucolor II \*, RCA COSMAC VIP \*, FM Towns \*, Commander X16 |
+| PC Games | LaserDisc Games, Quake II, Quake III Arena, Doom 3 |
+| Homebrew | Lutro, ChaiLove, MicroW8, VaporSpec, GameTank, BennuGD |
 
 ## Other apps
 
