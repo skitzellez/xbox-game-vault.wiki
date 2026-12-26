@@ -1,8 +1,9 @@
-Game Vault has no account, no ads and no tracking. Here's every place it connects to, and why.
+Game Vault has no account of its own (you can sign in with Discord if you want), no ads and no tracking. Here's the short version of what it connects to, and why. The [full list](https://github.com/skitzellez/xbox-game-vault#-privacy-what-game-vault-sends) is on the main page, and the [privacy policy](https://gamevault.fyi/privacy/) is on our website.
 
 | Where | What for | When |
 |---|---|---|
-| Skitzelles' private report storage | Problem reports: the logs of the games you played (game file name, how it ran, the buttons held, what happened, crash details, the console model) and the emulators' own logs. After a crash, also the last few small pictures of the screen from before it. | **Only if you said yes.** Turn it off any time in Options. |
+| Skitzelles' private report storage | Problem reports: the logs of the games you played (game file name, how it ran, the buttons held, what happened, crash details, the console model) and the emulators' own logs. After a crash, also the last few small pictures of the screen from before it. | **Only if you said yes.** Turn it off any time in **Options > Console > Report Problems**. |
+| Game Vault's own server (gamevault.fyi) | Box art, compatibility and per-game fixes, shared graphics data for a few emulators (nothing about you), and the Chat, Daily Challenge, Achievements and Discord sign-in when you use them | Now and then, and when you use those features |
 | GameTDB and the libretro thumbnail server | Game names, box art and small preview pictures | When a game is new to the library |
 | LaunchBox Games Database (images.launchbox-app.com) | Box art, and a game page's background, logo and screenshots, asked for by picture name (nothing about you) | When a game is new, or the first time you open its page |
 | Flashpoint Archive (infinity.flashpointarchive.org) | Pictures for Flash games | When a Flash game without a cover is new |

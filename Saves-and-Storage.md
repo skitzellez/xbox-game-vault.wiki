@@ -56,5 +56,5 @@ If it's still full, remove Dev Mode apps you don't use in Dev Home. Their files 
 
 Game Vault searches every drive, including the console's own **Dev storage**. Games you put there show up like games on a USB drive.
 
-- Dev storage starts at 5 GB. You can raise it in **Dev Home > Manage Dev Storage**.
-- A Dev Mode reset erases it, so keep a copy of anything you put there.
+- Dev storage starts at 5 GB.
+- **Changing its size in Dev Home erases everything on it**, your installed apps included. So does a Dev Mode reset. Keep a copy of anything you put there, and use a USB drive for your games instead of making Dev storage bigger.

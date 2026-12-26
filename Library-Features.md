@@ -18,10 +18,13 @@
 | **ONLINE** | Online players, rooms and game nights. See [Playing Online](Playing-Online). |
 | **MOVIES & MUSIC** | Your own videos, music and pictures |
 | **DAILY CHALLENGE** | Today's game and its leaderboard |
+| **ACHIEVEMENTS** | Your last unlocks, the ones you're closest to, and the Game Vault leaderboard |
+| **CHAT** | Talk with other players |
+| **READING** | Comics, manga, magazines and your own books |
 | **JAVA** | Old School RuneScape and your Java phone games |
 | **TEKNOPARROT** | Windows-based arcade games |
 
-A tab only shows when you have games for it. You can hide ONLINE and MOVIES & MUSIC in **Options > Library > Main screen tabs**.
+A tab only shows when you have games for it. You can hide the ones you don't use (not the systems) in **Options > Library > Main Screen Tabs**. **Options > Library > Group by Maker** puts each maker's systems on one tab.
 
 ## Themes
 
@@ -36,11 +39,19 @@ Pick one in **Options > Look & sound > Themes**.
 | **Display case** | The boxes standing on wooden shelves, a shelf per system |
 | **Timeline** | Every game on the year it came out, oldest first. LB and RB jump a decade. |
 
-Every console gets its own colours and moving background. Covers can be flat or 3D boxes.
+You can also make your own look with a wallpaper, a highlight color, menu music and sounds. Every console gets its own colours and moving background. Covers can be flat or 3D boxes.
 
 ## Daily Challenge
 
 One classic game a day for everyone. Sign in to RetroAchievements, play today's challenge in hardcore mode, and your score goes on a leaderboard. Beat the score, climb the top 10 and keep your streak going.
+
+## Chat
+
+Talk with other players in the CHAT tab. Ready-made messages show in everyone's own language, and you can type your own with emojis. Reading is open to all. To write, press **X** in the tab, scan the code with your phone and sign in with Discord. Chat never shows in Kid mode.
+
+## Reading
+
+More than 300 free comics and manga and more than 100 free gaming magazines, ready to read on the TV. Add your own books (EPUB, TXT, PDF), comics (CBZ, CBR, PDF) and magazines from your phone or a USB drive.
 
 ## Search
 

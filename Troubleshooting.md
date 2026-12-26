@@ -16,7 +16,7 @@ The game's page says which file it needs. Put it in `Game Vault\bios` on your US
 RetroArch may still be open from last time. Open it from Home, choose **Quit**, then try again.
 
 **An Xbox game says the disc is dirty or damaged**
-Open the game's page and use **Fresh cache** under Game Settings.
+Open the game's page and use **Fresh Cache** under Game Settings.
 
 **Wii U games don't start**
 Wii U games need an **NTFS** drive. If Game Vault says Cemu can't read your drive, plug it into your PC and run the setup once. It fixes the drive without erasing anything.
@@ -40,7 +40,7 @@ If Game Vault says its own build of that emulator works better, run the PC setup
 
 Reports are how most fixes happen.
 
-**Automatic reports.** The first time Game Vault starts, it asks if it may send problem reports. If you said yes, the logs of the games you played are sent by themselves after you play. Nothing else to do. You can turn it on or off in **Options > Console > Problem reports**.
+**Automatic reports.** The first time Game Vault starts, it asks if it may send problem reports. If you said yes, the logs of the games you played are sent by themselves after you play. Nothing else to do. You can turn it on or off in **Options > Console > Report Problems**.
 
 **Right now.** Just had a problem? **Options > Console > Troubleshooting > Send a problem report now** sends the logs of your last games straight away.
 

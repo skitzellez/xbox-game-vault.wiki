@@ -4,16 +4,16 @@ Game Vault plays over 200 systems. You never pick an emulator yourself: Game Vau
 
 | System | Plays in |
 |---|---|
-| Original Xbox | xemu for Xbox Dev Mode (ours) |
+| Original Xbox | Game Vault · Xbox (ours, based on xbased by crazyriddler). Our xemu is the backup. |
 | Xbox 360 | Xenia for Game Vault (ours, based on Xenia Canary). Series X\|S only. |
-| PlayStation | RetroArch for Game Vault |
+| PlayStation | DuckStation for Game Vault (ours, based on DuckStation). RetroArch is the backup. |
 | PlayStation 2 | XBSX2 for Game Vault (ours, based on XBSX2) |
-| PlayStation 3 | RPCS3 for Game Vault (ours, based on RPCS3) |
+| PlayStation 3 (early) | RPCS3 for Game Vault (ours, based on RPCS3) |
 | PSP | PPSSPP for Game Vault (ours, based on PPSSPP) |
-| PS Vita | Game Vault · PS Vita (ours, based on Vitox and Vita3K) |
+| PS Vita (early) | Game Vault · PS Vita (ours, based on Vitox and Vita3K) |
 | GameCube and Wii | Dolphin for Game Vault (ours) |
 | Wii U | Game Vault · Wii U (ours, based on Cemu) |
-| Dreamcast | Flycast for Game Vault (ours), or the original Flycast app |
+| Dreamcast | Flycast for Game Vault (ours, based on Flycast) |
 | Nintendo 3DS | Game Vault · Azahar (ours, Series X\|S) once it's installed. Otherwise RetroArch for Game Vault. |
 | Nintendo Switch | [Jadyx](https://github.com/JulianDr14/jadyx) by JulianDr14. Not ours: install it yourself from its page (0.4.4.4 or newer). Game Vault finds your Switch games and starts them in it. |
 | Sega Saturn | Game Vault · Ymir (ours, Series X\|S) once it's installed and your Saturn BIOS is on the drive. Otherwise RetroArch for Game Vault. |
@@ -25,6 +25,7 @@ Game Vault plays over 200 systems. You never pick an emulator yourself: Game Vau
 | Arcade sets (FinalBurn Neo and MAME, known by their `.zip` name), Sega Model 3 and Hyper Neo Geo 64 | RetroArch for Game Vault |
 | Sega NAOMI, NAOMI 2 and Atomiswave | Flycast for Game Vault |
 | Triforce | Dolphin for Game Vault |
+| Sega Chihiro | Game Vault · Xbox (xbased) |
 | TeknoParrot: Windows-based arcade games (early) | Game Vault · Arcade (ours). They have their own TEKNOPARROT tab. |
 
 All arcade games share the ARCADE tab. You can browse it by maker and by board.
@@ -49,7 +50,7 @@ These play in **RetroArch for Game Vault** too.
 | Group | Systems |
 |---|---|
 | Home computers | MSX, MSX2, MSX2+, MSX turbo R, Commodore 64, VIC-20, Plus/4, Amiga, ZX Spectrum, ZX81, Atari ST, Atari 800, Apple II, Macintosh, Amstrad CPC, BBC Micro, Thomson, PC-88, PC-98, Sharp X1, X68000 |
-| PC games | DOS, ScummVM adventures, Doom, Quake, Wolfenstein 3D, Cave Story, RPG Maker 2000/2003, text adventures |
+| PC games | DOS, Windows 9x \*, ScummVM adventures, Doom, Quake, Wolfenstein 3D, Cave Story, RPG Maker 2000/2003, text adventures |
 | Homebrew | PICO-8, CHIP-8, Arduboy, TIC-80, WASM-4, LowRes NX, Vircon32, Uzebox |
 
 ## Newest systems

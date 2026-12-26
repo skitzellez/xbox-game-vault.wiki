@@ -6,9 +6,13 @@ New versions of Game Vault download in the background and start the next time yo
 
 The same goes for these emulators once you have a recent version:
 
-- **xemu** (original Xbox)
+- **Game Vault · Xbox** (xbased) and **xemu** (original Xbox)
+- **Xenia for Game Vault** (Xbox 360)
+- **RetroArch for Game Vault** (classic systems)
 - **Dolphin for Game Vault** (GameCube and Wii)
 - **XBSX2 for Game Vault** (PlayStation 2)
+- **Game Vault · Wii U**, **Game Vault · PS Vita**, **Game Vault · Azahar** (3DS) and **Flycast for Game Vault**
+- **Game Vault · Web** and **Game Vault · Java**
 
 Don't want anything to download on its own? Turn off **Options > Console > Automatic updates**. Updates still shows what's new, so you can update when it suits you.
 
@@ -30,7 +34,7 @@ A few tips:
 - When the phone says it's done, press **B** and play. The Xbox finishes the update the next time that app starts (it may say queued until then).
 - Installing an app for the first time? Open it once from Dev Home so Game Vault can see it. That's only needed the first time.
 
-## With the PC setup
+## With the setup on a computer
 
 Running **GameVault-Setup.zip** from the [latest release](https://github.com/skitzellez/xbox-game-vault/releases/latest) again updates anything that's out of date. You don't need to leave your PC on for updates anymore, since Game Vault keeps itself and its emulators up to date. If you turned on the old hourly PC updates in an earlier setup, running the new setup once turns them off.
 

@@ -12,7 +12,7 @@ To see what each system has, open **Options > Systems > BIOS**.
 
 | System | Needs | Without your own |
 |---|---|---|
-| Original Xbox | Your own Xbox BIOS and MCPX 1.0 boot ROM (512 bytes) for online play and the Xbox dashboard | A free BIOS (SpiritBoot) is built in. Games play offline. |
+| Original Xbox | Your own Xbox BIOS and MCPX 1.0 boot ROM (512 bytes) for online play and the Xbox dashboard | A free BIOS (OXOS) is built in. Games play offline. |
 | PlayStation | Your own PS1 BIOS plays the most games | A free BIOS (OpenBIOS) is built in |
 | PlayStation 2 | A BIOS from a PS2 you own (4 MB, often named `SCPH-....bin`) plays the most games | A free BIOS (OpenPS2BIOS, beta) is built in. Many games play, not all. |
 | Sega Saturn | Your own Saturn BIOS for Game Vault · Ymir | Plays in RetroArch with its built-in replacement |
@@ -22,6 +22,8 @@ To see what each system has, open **Options > Systems > BIOS**.
 | NAOMI and Atomiswave | `naomi.zip`, `awbios.zip` and so on, next to the game or in Flycast's data folder | Needed |
 | Atari ST | Your own TOS ROM (`tos.img`) | A free one (EmuTOS) is built in |
 | MSX | Your own MSX BIOS | A free one (C-BIOS) is built in |
+| Sharp X68000 | Your own X68000 BIOS | A free one is built in |
+| The newest systems | Many need their own files. Each system's page on [gamevault.fyi](https://gamevault.fyi/#systems) names them. | Needed for most of them |
 
 When your own BIOS is there, Game Vault uses it first. In **Options > Systems > BIOS** you can switch a system to **Free** or back to **Automatic**.
 

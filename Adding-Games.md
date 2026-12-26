@@ -13,17 +13,17 @@ Game Vault reads the files themselves, so a PlayStation 2 game is never mixed up
 | Kind | How it plays |
 |---|---|
 | Cartridge ROMs in `.zip` or `.7z` | Straight from the archive. Nothing is unpacked. |
-| Disc games and Xbox 360 arcade games in `.7z` or `.rar` | Unpacked once onto the console the first time you play, then they start right away. `.rar` unpacks a lot faster than `.7z`. |
+| Disc games and Xbox 360 arcade games in `.7z` or `.rar` | Unpacked once the first time you play, then they start right away. `.rar` unpacks a lot faster than `.7z`. |
 | `.chd` | Plays as it is. The smallest form for CD games. |
 | Arcade sets | Keep the `.zip` name unchanged (like `sf2.zip`), with the BIOS sets they need (like `neogeo.zip` or `naomi.zip`) in the same folder. |
 
-Unpacked copies stay on the console until the space is needed for another game. The archive on your drive is never changed.
+Unpacked copies stay until the space is needed for another game. The archive on your drive is never changed.
 
 ## Special cases
 
 | Games | What to know |
 |---|---|
-| Original Xbox | ISO (XISO), full disc dumps, and unpacked game folders (a folder with `default.xbe` in it) all play as they are. |
+| Original Xbox | ISO (XISO), full disc dumps, and unpacked game folders (a folder with `default.xbe` in it) all play as they are. Packed games work as `.7z` or `.rar`, not `.zip`. |
 | Xbox 360 | ISO, ZAR, Games on Demand (GOD), and Xbox Live Arcade games. Your own title updates and DLC go on the USB drive too (see [Game Page](Game-Page)). |
 | PlayStation 3 | Game folders, ISO and `.pkg` packages. A package installs itself on its first start. |
 | PS Vita | `.vpk` files and unpacked game folders. |
@@ -37,12 +37,11 @@ Unpacked copies stay on the console until the space is needed for another game. 
 
 ## Game discs in the Xbox drive
 
-PlayStation and PlayStation 2 discs you own play straight from the Series X disc drive. Put one in and press **View** on the library screen, or open **Options > Library > Disc in the drive**.
+PlayStation, PlayStation 2, Saturn, Sega CD, PC Engine CD and 3DO discs you own play straight from the Series X disc drive. Put one in and press **View** on the library screen, or open **Options > Library > Disc in the drive**.
 
 You can play from the disc, or copy it to your USB drive once. A copy loads faster and doesn't need the disc in the drive.
 
-- **Original Xbox discs** can't be read by the Series X|S drive, it only sees a small video part. Copy them on a PC with a drive that reads Xbox discs, or from a modded Xbox, then play from the USB drive.
-- **PlayStation 1 discs** play from the drive, but they can't be copied yet.
+- **Original Xbox, Xbox 360 and Dreamcast discs** can't be read by the Series X drive. Copy Xbox discs on a PC with a drive that reads Xbox discs, or from a modded Xbox, then play from the USB drive.
 - **Movie discs** (DVD and Blu-ray) are copy-protected, so Game Vault doesn't play them. Microsoft's Blu-ray Player app does, in Retail mode.
 - If the Xbox shows an error when you put a disc in, Game Vault shows you how to turn off the Xbox setting that causes it.
 

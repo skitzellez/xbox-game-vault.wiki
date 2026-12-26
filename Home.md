@@ -14,7 +14,7 @@ Welcome to the Game Vault wiki. Game Vault turns an Xbox Series X|S in Developer
 
 | | Page | What you'll find |
 |---|---|---|
-| 1 | [Installing](Installing) | Dev Mode, the setup program for Windows or Mac, and the first start |
+| 1 | [Installing](Installing) | Dev Mode, the setup for Windows, Mac or Linux, and the first start |
 | 2 | [Adding Games](Adding-Games) | USB drives, folders, file types, zips and game discs |
 | 3 | [Controls](Controls) | Every button in Game Vault and in each emulator |
 | 4 | [Updating](Updating) | How Game Vault and its emulators stay up to date |

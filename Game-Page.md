@@ -6,13 +6,16 @@ Move through the list with the **D-pad** and press **A**. **LB** and **RB** jump
 
 | Item | What it does |
 |---|---|
+| **Resume** | Goes back to where you quit a RetroArch game. **Play from Start** begins again. |
 | **Play** | Starts the game |
 | **Game Settings** | Everything else for this game (see below) |
 | **Play Online** | Opens an online room for this game, or joins one that's open. Shows for games that can play online. |
 | **Save States** | Start right from one of your save states, with a picture of each |
 | **Manual** | Opens the game's manual, when one is found for it |
-| **Favorite** | Adds the game to FAVORITES, or takes it off |
-| **Delete** | Deletes the game from the drive. It asks first, and your saves are kept. |
+| **View Box** | The cover full screen. Turn it over to read the back, and zoom in. |
+| **Company** | Who made the game, their story, and your other games by them |
+| **The star** | Adds the game to FAVORITES, or takes it off |
+| **Delete** (View) | Deletes the game from the drive. It asks first, and your saves are kept. |
 
 The pictures are saved on your USB drive next to your box art, so they don't download again.
 
@@ -29,10 +32,11 @@ The pictures are saved on your USB drive next to your box art, so they don't dow
 
 ## Original Xbox games
 
-Xbox games get a few extra settings:
+Xbox games get a few extra settings. Some are for xemu only:
 
 | Setting | What it does |
 |---|---|
+| **Emulator** | Which emulator plays this game. Automatic uses your choice in **Options > Systems > Xbox Emulator** (xbased unless you changed it). xemu is the backup for games that need it. |
 | **Picture** | Fill the screen, or keep the game's original shape |
 | **Auto quality** | On (the default): when the console can't keep up at your render scale, it steps down for a while and says so. Off: your render scale exactly. |
 | **60 FPS** (experimental) | For games locked to 30 fps. If a game runs too fast, turn it off. |
@@ -56,7 +60,7 @@ Xbox 360 games have their own **Xbox 360 Settings** page under Game Settings. Th
 | **Graphics read-back** | Fast is the normal choice. Full fixes missing effects in a few games but is slower. Off is fastest. |
 | **Arcade full game** | For Xbox Live Arcade games: play the full game you own instead of the trial |
 | **Game language** | The language the game is told the console uses |
-| **System Link** | Play with other consoles and PCs on your home network, or over the internet with XLink Kai running on a PC |
+| **System Link** | Play with other consoles and PCs on your home network, with other Game Vault players through Link Play, or with XLink Kai running on a PC |
 | **Updates & DLC** | Your own title updates and DLC from the USB drive, and which game version to play |
 
 New updates and DLC install the next time an Xbox 360 game starts. Big DLC takes about a minute there.

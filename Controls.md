@@ -18,9 +18,10 @@ A USB keyboard works too. Type straight into Search, web addresses and names, an
 
 | Button | What it does |
 |---|---|
-| **D-pad** and **A** | Pick something from the list (Play, Game Settings, Play Online, Save States and more) |
+| **D-pad** and **A** | Pick something from the list (Resume, Play, Game Settings, Play Online, Save States and more) |
 | **LB / RB** | Next or previous game |
 | **Y** | Change the box art |
+| **View** | Delete the game (it asks first) |
 | **B** | Back to the library |
 
 See [Game Page](Game-Page) for everything on it.
@@ -37,7 +38,14 @@ See [Game Page](Game-Page) for everything on it.
 
 ## In the emulators
 
-**Original Xbox (xemu)**
+**Original Xbox (xbased)**
+
+| Buttons | What they do |
+|---|---|
+| **View + Menu** | xbased's menu, with save states and settings |
+| Hold **Menu + LB + RB** for 2 seconds | Back to Game Vault |
+
+**Original Xbox in xemu (the backup)**
 
 | Buttons | What they do |
 |---|---|
@@ -55,13 +63,20 @@ In **Options > Systems > Xemu setup** you can choose which buttons open xemu's m
 | **View + LB** | Quick load |
 | **Start + View** | Quick menu: Return to Game Vault, Quick Save, Quick Load and Sharper Picture strength |
 
+**PlayStation (DuckStation)**
+
+| Buttons | What they do |
+|---|---|
+| **View + Menu** | The menu: save and load states, settings, and Return to Game Vault at the top |
+| Hold **View + Menu** | Back to Game Vault |
+
 **Classic systems (RetroArch)**
 
-Open RetroArch's Quick Menu. **Return to Game Vault** is the first option, with the Game Vault icon. It closes the game and takes you straight back.
+Press **View + Menu** to open RetroArch's Quick Menu. **Return to Game Vault** is the first option, with the Game Vault icon. It closes the game and takes you straight back.
 
 **Nintendo 3DS (Azahar)**
 
-Press **Start + Select** for the pause screen: Resume, Quick Save, Quick Load, Swap Screens, Screen Layout, Settings and Quit to Game Vault.
+Press **View + Menu** for the pause screen: Resume, Quick Save, Quick Load, Swap Screens, Screen Layout, Settings and Quit to Game Vault. Hold **Menu + LB + RB** for 2 seconds to go straight back.
 
 **Sega Saturn (Ymir)**
 

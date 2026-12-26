@@ -1,9 +1,9 @@
 You don't need a USB drive for every game. Game Vault can play games from a shared folder on your PC, a NAS, or your own cloud.
 
-## The easiest way: from your Windows PC
+## The easiest way: from your PC
 
 1. Open Game Vault on the TV.
-2. On the PC, run **Share Games With Xbox** from the setup zip and pick your games folder.
+2. On the PC (Windows or Linux), run **Share Games With Xbox** from the setup folder and pick your games folder.
 3. The TV asks if you want to add games from that PC. Press **A**.
 
 That's it. Nothing to type. The PC gets its own account that can only read that folder, so your own Windows account and password are never used.
@@ -30,9 +30,11 @@ Games from a cloud download to the Xbox the first time you play them.
 
 | Games | How they play |
 |---|---|
-| Original Xbox | Straight from the network |
+| Original Xbox | Copied to the console the first time (straight from the network if you pick xemu) |
 | Xbox 360 (ISO, Games on Demand, Arcade, unpacked games) | Straight from the network, no install or converting |
 | PlayStation 3 | Straight from the network |
+| PlayStation 2 (ISO) | Straight from the network |
+| GameCube and Wii | Straight from the network |
 | Wii U disc images (WUD/WUX) | Straight from the network |
 | PlayStation and most cartridge consoles, zipped or not | Straight from the network |
 | Everything else | Copied to the console the first time you play, then it starts right away |
